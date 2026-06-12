@@ -1,0 +1,41 @@
+def chatbot():
+    print("🤖 ChatBot: Hello! I am your assistant. Type 'bye' to exit.")
+    print("-" * 40)
+    
+    while True:
+        user_input = input("You: ").lower().strip()
+        
+        if user_input == "hello" or user_input == "hi":
+            print("🤖 ChatBot: Hi! How can I help you?")
+            
+        elif user_input == "how are you":
+            print("🤖 ChatBot: I'm fine, thanks! How about you?")
+            
+        elif user_input == "what is your name":
+            print("🤖 ChatBot: I am CodeAlpha Bot!")
+            
+        elif user_input == "what can you do":
+            print("🤖 ChatBot: I can chat with you and answer basic questions!")
+            
+        elif user_input == "good morning":
+            print("🤖 ChatBot: Good Morning! Have a wonderful day!")
+            
+        elif user_input == "good night":
+            print("🤖 ChatBot: Good Night! Sweet dreams! 🌙")
+            
+        elif user_input == "tell me a joke":
+            print("🤖 ChatBot: why did the programmer quit? because he didn't get arrays!😂")
+
+        elif user_input == "help ":
+            print("🤖 ChatBot:you can ask me: hello, how are you, what is your name tell me a joke ,   bye!")
+                
+    
+        elif user_input == "bye" or user_input == "goodbye":
+            print("🤖 ChatBot: Goodbye! Have a great day! 👋")
+            break
+            
+        else:
+            print("🤖 ChatBot: Sorry, I didn't understand that.")
+
+# Run the chatbot
+chatbot()
